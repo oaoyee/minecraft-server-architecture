@@ -42,11 +42,11 @@ This follows a practical approach:
 ---
 
 ## Architecture
-
+<pre>
 Players → Proxy Layer → Proxy Layer → Home Server  
                      ↑  
                 DDoS absorbed here  
-
+</pre>
 - Multi-layer proxy structure to hide real IP  
 - Traffic is filtered and redirected before reaching the main server  
 - External nodes handle most of the attack traffic  
