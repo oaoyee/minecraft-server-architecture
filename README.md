@@ -43,9 +43,9 @@ This follows a practical approach:
 
 ## Architecture
 <pre>
-Players → Proxy Layer → Proxy Layer → Home Server  
-                     ↑  
-                DDoS absorbed here  
+Players → DNS → Proxy Nodes → Home Server
+                  ↑
+          DDoS distributed here
 </pre>
 - Multi-layer proxy structure to hide real IP  
 - Traffic is filtered and redirected before reaching the main server  
